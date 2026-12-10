@@ -352,6 +352,11 @@ export default function Nav() {
 							href: "https://minkarta.lantmateriet.se/map",
 							label: t("nav.lantmaterietMap"),
 						},
+						{
+							type: "external",
+							href: "https://www.trafikverket.se/trafikinformation/vag/?TrafficType=personalTraffic&map=0%2F623725.85%2F6930031.98%2F&Layers=RoadWeather%2B&map_x=672384.3169&map_y=6574206.65452&map_z=8&map_l=111100001110000",
+							label: t("nav.roadWeatherMap"),
+						},
 					],
 				},
 			],
