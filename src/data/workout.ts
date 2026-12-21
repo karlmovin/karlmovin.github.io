@@ -20,6 +20,8 @@ export type Item = Variant[];
 export type Block = {
 	id: string;
 	title: Translated;
+	/** Optional short explanation, shown in a collapsed "more info" */
+	info?: Translated;
 	items: Item[];
 };
 

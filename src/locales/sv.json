@@ -313,11 +313,15 @@
 	"knees": {
 		"title": "Knäträning",
 		"tips": {
-			"freq": "3 pass/vecka · ca 5 min",
-			"pain": "Max lätt obehag, aldrig skarp smärta",
-			"tempo": "Sänk dig långsamt"
+			"freq": "3 pass/vecka",
+			"pain": "Grönt: ingen smärta · Gult: lätt, inte värre · Rött: avbryt",
+			"tempo": "Full rörelse, sänk långsamt"
 		},
-		"summaryTitle": "Knäträning"
+		"summaryTitle": "Knäträning",
+		"sources": "Källor",
+		"sourcesNote": "Övningarna är förenklade (utan redskap) efter källorna. Där artikeln saknar siffror är reps mina förslag. Se länkarna för videor och progressioner.",
+		"whyTitle": "Varför fot och höft?",
+		"why": "Båda källorna menar att knäet oftast är offret, inte orsaken. Om vrister och höfter inte rör sig eller orkar tillräckligt får knäet ta smällen. Därför ingår några övningar för dem här, tillsammans med övningar där knäet själv belastas."
 	},
 	"workout": {
 		"title": "Styrkepass",
@@ -327,6 +331,7 @@
 			"tempo": "Sänk dig långsamt"
 		},
 		"progress": "Genomförda moment",
+		"moreInfo": "Mer info",
 		"markDone": "Markera som klar",
 		"set": "set {{n}}",
 		"unit": { "reps": "reps", "sec": "sek", "min": "min" },

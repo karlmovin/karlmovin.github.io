@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { type ReactNode, useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { t as tl } from "../data/i18n-helpers";
 import type { Block, Item, Unit, Variant } from "../data/workout";
@@ -42,10 +42,21 @@ type Props = {
 	/** Translation namespace holding title, summaryTitle and tips.* */
 	ns: string;
 	tips: string[];
+	/** Optional content above the log, e.g. a collapsed explanation */
+	intro?: ReactNode;
+	/** Optional content below the log, e.g. sources */
+	footer?: ReactNode;
 };
 
 /** Shared exercise log: per-set inputs, copyable summary, last-time hints. */
-export default function ExerciseLog({ blocks, storageKey, ns, tips }: Props) {
+export default function ExerciseLog({
+	blocks,
+	storageKey,
+	ns,
+	tips,
+	intro,
+	footer,
+}: Props) {
 	const { t, i18n } = useTranslation();
 	const lang = i18n.language;
 	const DRAFT_KEY = `${storageKey}:draft:v2`;
@@ -160,6 +171,8 @@ export default function ExerciseLog({ blocks, storageKey, ns, tips }: Props) {
 				))}
 			</ul>
 
+			{intro}
+
 			<div
 				className="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700 mb-5 overflow-hidden"
 				role="progressbar"
@@ -207,6 +220,15 @@ export default function ExerciseLog({ blocks, storageKey, ns, tips }: Props) {
 									✓
 								</button>
 							</div>
+
+							{block.info && (
+								<details className="mb-3 -mt-1 text-sm text-gray-600 dark:text-gray-400">
+									<summary className="cursor-pointer text-xs text-gray-500 dark:text-gray-400">
+										{t("workout.moreInfo")}
+									</summary>
+									<p className="mt-1">{tl(block.info, lang)}</p>
+								</details>
+							)}
 
 							<div className="space-y-3">
 								{block.items.map((item) => {
@@ -313,6 +335,7 @@ export default function ExerciseLog({ blocks, storageKey, ns, tips }: Props) {
 					</div>
 				</section>
 			)}
+			{footer}
 		</main>
 	);
 }

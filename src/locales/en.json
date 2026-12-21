@@ -313,11 +313,15 @@
 	"knees": {
 		"title": "Knee training",
 		"tips": {
-			"freq": "3 sessions/week · about 5 min",
-			"pain": "Mild discomfort at most, never sharp pain",
-			"tempo": "Lower slowly"
+			"freq": "3 sessions/week",
+			"pain": "Green: no pain · Yellow: mild, not worsening · Red: stop",
+			"tempo": "Full range, lower slowly"
 		},
-		"summaryTitle": "Knee training"
+		"summaryTitle": "Knee training",
+		"sources": "Sources",
+		"sourcesNote": "Exercises are simplified (no equipment) from the sources. Where the article gives no numbers, reps are my suggestions. See the links for videos and progressions.",
+		"whyTitle": "Why foot and hip?",
+		"why": "Both sources argue the knee is usually the victim, not the cause. If ankles and hips lack mobility or strength, the knee takes the hit. That is why a few exercises for them are included, alongside exercises that load the knee itself."
 	},
 	"workout": {
 		"title": "Workout",
@@ -327,6 +331,7 @@
 			"tempo": "Lower slowly"
 		},
 		"progress": "Completed blocks",
+		"moreInfo": "More info",
 		"markDone": "Mark as done",
 		"set": "set {{n}}",
 		"unit": { "reps": "reps", "sec": "sec", "min": "min" },
