@@ -24,7 +24,8 @@
 		"wine": "Vin",
 		"wishlist": "Önskelista",
 		"foodAndDrink": "Mat och dryck",
-		"temperatures": "Innertemperaturer"
+		"temperatures": "Innertemperaturer",
+		"workout": "Styrkepass"
 	},
 	"theme": {
 		"toggle": "V\u00e4xla mellan ljust och m\u00f6rkt tema"
@@ -288,6 +289,25 @@
 			"ecological": "Ekologiskt",
 			"social": "Sällskapsvin"
 		}
+	},
+	"workout": {
+		"title": "Styrkepass",
+		"tips": {
+			"freq": "2–3 pass/vecka",
+			"reserve": "Sluta 1–2 reps före utmattning",
+			"tempo": "Sänk dig långsamt"
+		},
+		"progress": "Genomförda moment",
+		"markDone": "Markera som klar",
+		"set": "set {{n}}",
+		"unit": { "reps": "reps", "sec": "sek", "min": "min" },
+		"finish": "Klar – skapa sammanfattning",
+		"summary": "Sammanfattning",
+		"summaryTitle": "Styrkepass",
+		"nextSession": "Nästa pass: {{from}} – {{to}} (minst en vilodag emellan)",
+		"copy": "Kopiera",
+		"copied": "Kopierat ✓",
+		"reset": "Börja om"
 	},
 	"verktyg": {
 		"period": {

@@ -24,7 +24,8 @@
 		"wine": "Wine",
 		"wishlist": "Wishlist",
 		"foodAndDrink": "Food & drink",
-		"temperatures": "Internal temperatures"
+		"temperatures": "Internal temperatures",
+		"workout": "Workout"
 	},
 	"theme": {
 		"toggle": "Toggle between light and dark theme"
@@ -288,6 +289,25 @@
 			"ecological": "Organic",
 			"social": "Social wine"
 		}
+	},
+	"workout": {
+		"title": "Workout",
+		"tips": {
+			"freq": "2–3 sessions/week",
+			"reserve": "Stop 1–2 reps before failure",
+			"tempo": "Lower slowly"
+		},
+		"progress": "Completed blocks",
+		"markDone": "Mark as done",
+		"set": "set {{n}}",
+		"unit": { "reps": "reps", "sec": "sec", "min": "min" },
+		"finish": "Done – create summary",
+		"summary": "Summary",
+		"summaryTitle": "Workout",
+		"nextSession": "Next session: {{from}} – {{to}} (at least one rest day between)",
+		"copy": "Copy",
+		"copied": "Copied ✓",
+		"reset": "Start over"
 	},
 	"verktyg": {
 		"period": {

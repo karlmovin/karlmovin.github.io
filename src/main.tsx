@@ -23,6 +23,7 @@ import Weather from "./routes/weather.tsx";
 import Wines from "./routes/wines.tsx";
 import Wishlist from "./routes/wishlist.tsx";
 import Woodworking from "./routes/woodworking.tsx";
+import Workout from "./routes/workout.tsx";
 
 const router = createBrowserRouter([
 	{
@@ -96,6 +97,10 @@ const router = createBrowserRouter([
 					{
 						path: "temperatures",
 						element: <Temperatures />,
+					},
+					{
+						path: "workout",
+						element: <Workout />,
 					},
 				],
 			},
