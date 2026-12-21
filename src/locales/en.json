@@ -26,7 +26,9 @@
 		"foodAndDrink": "Food & drink",
 		"temperatures": "Internal temperatures",
 		"workout": "Workout",
-		"stretch": "Stretch"
+		"stretch": "Stretch",
+		"health": "Health",
+		"knees": "Knees"
 	},
 	"theme": {
 		"toggle": "Toggle between light and dark theme"
@@ -307,6 +309,15 @@
 		"secs": "{{s}} s",
 		"done": "Done! Nice work.",
 		"again": "Go again"
+	},
+	"knees": {
+		"title": "Knee training",
+		"tips": {
+			"freq": "3 sessions/week",
+			"pain": "Mild discomfort at most, never sharp pain",
+			"tempo": "Lower slowly"
+		},
+		"summaryTitle": "Knee training"
 	},
 	"workout": {
 		"title": "Workout",

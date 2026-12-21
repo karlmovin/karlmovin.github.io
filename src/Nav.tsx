@@ -335,6 +335,15 @@ export default function Nav() {
 				{ type: "link", to: "pass-calculator", label: t("nav.seasonPass") },
 				{
 					type: "group",
+					label: t("nav.health"),
+					children: [
+						{ type: "link", to: "workout", label: t("nav.workout") },
+						{ type: "link", to: "stretch", label: t("nav.stretch") },
+						{ type: "link", to: "knees", label: t("nav.knees") },
+					],
+				},
+				{
+					type: "group",
 					label: t("nav.maps"),
 					children: [
 						{
@@ -389,8 +398,6 @@ export default function Nav() {
 				},
 				{ type: "link", to: "rpg", label: t("nav.rpg") },
 				{ type: "link", to: "wishlist", label: t("nav.wishlist") },
-				{ type: "link", to: "workout", label: t("nav.workout") },
-				{ type: "link", to: "stretch", label: t("nav.stretch") },
 				{
 					type: "external",
 					href: "https://boardgamegeek.com/collection/user/Suparn",
