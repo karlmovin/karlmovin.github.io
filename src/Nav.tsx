@@ -389,11 +389,7 @@ export default function Nav() {
 				},
 				{ type: "link", to: "rpg", label: t("nav.rpg") },
 				{ type: "link", to: "wishlist", label: t("nav.wishlist") },
-				{
-					type: "external",
-					href: "https://stretchguide-vtpt2dgp.manus.space",
-					label: "stretch101",
-				},
+				{ type: "link", to: "workout", label: t("nav.workout") },
 				{
 					type: "external",
 					href: "https://boardgamegeek.com/collection/user/Suparn",
