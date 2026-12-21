@@ -25,7 +25,10 @@
 		"wishlist": "Wishlist",
 		"foodAndDrink": "Food & drink",
 		"temperatures": "Internal temperatures",
-		"workout": "Workout"
+		"workout": "Workout",
+		"stretch": "Stretch",
+		"health": "Health",
+		"knees": "Knees"
 	},
 	"theme": {
 		"toggle": "Toggle between light and dark theme"
@@ -290,6 +293,36 @@
 			"social": "Social wine"
 		}
 	},
+	"stretch": {
+		"title": "Stretch",
+		"tip": "Gentle pull, never pain. Breathe calmly.",
+		"minutes": "{{n}} min",
+		"start": "Start",
+		"pause": "Pause",
+		"resume": "Resume",
+		"skip": "Skip",
+		"stop": "Stop",
+		"left": "Left side",
+		"right": "Right side",
+		"step": "{{n}} / {{total}}",
+		"perSide": "{{s}} s per side",
+		"secs": "{{s}} s",
+		"done": "Done! Nice work.",
+		"again": "Go again"
+	},
+	"knees": {
+		"title": "Knee training",
+		"tips": {
+			"freq": "3 sessions/week",
+			"pain": "Green: no pain · Yellow: mild, not worsening · Red: stop",
+			"tempo": "Full range, lower slowly"
+		},
+		"summaryTitle": "Knee training",
+		"sources": "Sources",
+		"sourcesNote": "Exercises are simplified (no equipment) from the sources. Where the article gives no numbers, reps are my suggestions. See the links for videos and progressions.",
+		"whyTitle": "Why foot and hip?",
+		"why": "Both sources argue the knee is usually the victim, not the cause. If ankles and hips lack mobility or strength, the knee takes the hit. That is why a few exercises for them are included, alongside exercises that load the knee itself."
+	},
 	"workout": {
 		"title": "Workout",
 		"tips": {
@@ -298,6 +331,7 @@
 			"tempo": "Lower slowly"
 		},
 		"progress": "Completed blocks",
+		"moreInfo": "More info",
 		"markDone": "Mark as done",
 		"set": "set {{n}}",
 		"unit": { "reps": "reps", "sec": "sec", "min": "min" },

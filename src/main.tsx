@@ -12,11 +12,13 @@ import Blog from "./routes/blog.tsx";
 import BookPage from "./routes/book.tsx";
 import Books from "./routes/books.tsx";
 import Home from "./routes/home.tsx";
+import Knees from "./routes/knees.tsx";
 import LinksPage from "./routes/links.tsx";
 import News from "./routes/news.tsx";
 import PassCalculator from "./routes/pass-calculator.tsx";
 import Recipes from "./routes/recipes.tsx";
 import Rpg from "./routes/rpg.tsx";
+import Stretch from "./routes/stretch.tsx";
 import Sts from "./routes/sts.tsx";
 import Temperatures from "./routes/temperatures.tsx";
 import Weather from "./routes/weather.tsx";
@@ -97,6 +99,14 @@ const router = createBrowserRouter([
 					{
 						path: "temperatures",
 						element: <Temperatures />,
+					},
+					{
+						path: "knees",
+						element: <Knees />,
+					},
+					{
+						path: "stretch",
+						element: <Stretch />,
 					},
 					{
 						path: "workout",

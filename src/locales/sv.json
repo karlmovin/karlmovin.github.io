@@ -25,7 +25,10 @@
 		"wishlist": "Önskelista",
 		"foodAndDrink": "Mat och dryck",
 		"temperatures": "Innertemperaturer",
-		"workout": "Styrkepass"
+		"workout": "Styrkepass",
+		"stretch": "Stretch",
+		"health": "Hälsa",
+		"knees": "Knän"
 	},
 	"theme": {
 		"toggle": "V\u00e4xla mellan ljust och m\u00f6rkt tema"
@@ -290,6 +293,36 @@
 			"social": "Sällskapsvin"
 		}
 	},
+	"stretch": {
+		"title": "Stretch",
+		"tip": "Lätt sträck, aldrig smärta. Andas lugnt.",
+		"minutes": "{{n}} min",
+		"start": "Starta",
+		"pause": "Paus",
+		"resume": "Fortsätt",
+		"skip": "Hoppa över",
+		"stop": "Avsluta",
+		"left": "Vänster sida",
+		"right": "Höger sida",
+		"step": "{{n}} / {{total}}",
+		"perSide": "{{s}} s per sida",
+		"secs": "{{s}} s",
+		"done": "Klart! Bra jobbat.",
+		"again": "Kör igen"
+	},
+	"knees": {
+		"title": "Knäträning",
+		"tips": {
+			"freq": "3 pass/vecka",
+			"pain": "Grönt: ingen smärta · Gult: lätt, inte värre · Rött: avbryt",
+			"tempo": "Full rörelse, sänk långsamt"
+		},
+		"summaryTitle": "Knäträning",
+		"sources": "Källor",
+		"sourcesNote": "Övningarna är förenklade (utan redskap) efter källorna. Där artikeln saknar siffror är reps mina förslag. Se länkarna för videor och progressioner.",
+		"whyTitle": "Varför fot och höft?",
+		"why": "Båda källorna menar att knäet oftast är offret, inte orsaken. Om vrister och höfter inte rör sig eller orkar tillräckligt får knäet ta smällen. Därför ingår några övningar för dem här, tillsammans med övningar där knäet själv belastas."
+	},
 	"workout": {
 		"title": "Styrkepass",
 		"tips": {
@@ -298,6 +331,7 @@
 			"tempo": "Sänk dig långsamt"
 		},
 		"progress": "Genomförda moment",
+		"moreInfo": "Mer info",
 		"markDone": "Markera som klar",
 		"set": "set {{n}}",
 		"unit": { "reps": "reps", "sec": "sek", "min": "min" },
