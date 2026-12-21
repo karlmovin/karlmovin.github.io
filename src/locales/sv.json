@@ -299,7 +299,7 @@
 		},
 		"progress": "Genomförda moment",
 		"markDone": "Markera som klar",
-		"result": "antal",
+		"set": "set {{n}}",
 		"unit": { "reps": "reps", "sec": "sek", "min": "min" },
 		"finish": "Klar – skapa sammanfattning",
 		"summary": "Sammanfattning",

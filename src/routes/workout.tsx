@@ -1,18 +1,24 @@
 import { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { t as tl } from "../data/i18n-helpers";
-import { type Block, blocks, type Item, type Unit } from "../data/workout";
+import {
+	type Block,
+	blocks,
+	type Item,
+	type Unit,
+	type Variant,
+} from "../data/workout";
 
-const DRAFT_KEY = "workout:draft";
-const LAST_KEY = "workout:last";
+const DRAFT_KEY = "workout:draft:v2";
+const LAST_KEY = "workout:last:v2";
 
 type Draft = {
-	values: Record<string, string>;
+	values: Record<string, string[]>;
 	choice: Record<string, string>;
 	done: Record<string, boolean>;
 };
 
-type Last = { date: string; values: Record<string, string> };
+type Last = { date: string; values: Record<string, string[]> };
 
 const emptyDraft: Draft = { values: {}, choice: {}, done: {} };
 
@@ -26,6 +32,9 @@ function load<T>(key: string, fallback: T): T {
 }
 
 const itemKey = (item: Item) => item[0].id;
+
+/** Number of sets, read from a target like "3 × 5–8"; 1 if there is none. */
+const setsOf = (v: Variant) => Number(v.target.match(/^(\d+)\s*×/)?.[1] ?? 1);
 
 const unitLabel = (unit: Unit) =>
 	unit === "reps" ? "" : unit === "sec" ? " s" : " min";
@@ -51,12 +60,19 @@ export default function Workout() {
 	const selected = (item: Item) =>
 		item.find((v) => v.id === draft.choice[itemKey(item)]) ?? item[0];
 
-	const setValue = (block: Block, id: string, value: string) =>
-		setDraft((d) => ({
-			...d,
-			values: { ...d.values, [id]: value },
-			done: value ? { ...d.done, [block.id]: true } : d.done,
-		}));
+	const setValue = (block: Block, v: Variant, index: number, value: string) =>
+		setDraft((d) => {
+			const sets = Array.from(
+				{ length: setsOf(v) },
+				(_, i) => d.values[v.id]?.[i] ?? "",
+			);
+			sets[index] = value;
+			return {
+				...d,
+				values: { ...d.values, [v.id]: sets },
+				done: value ? { ...d.done, [block.id]: true } : d.done,
+			};
+		});
 
 	const toggleDone = (id: string) =>
 		setDraft((d) => ({ ...d, done: { ...d.done, [id]: !d.done[id] } }));
@@ -80,9 +96,11 @@ export default function Workout() {
 			for (const item of block.items) {
 				const v =
 					item.find((x) => x.id === draft.choice[itemKey(item)]) ?? item[0];
-				const val = draft.values[v.id];
-				if (v.track !== false && val) {
-					parts.push(`${tl(v.name, lang)} ${val}${unitLabel(v.unit)}`);
+				const sets = [...(draft.values[v.id] ?? [])];
+				while (sets.length && !sets[sets.length - 1]) sets.pop();
+				if (v.track !== false && sets.length) {
+					const nums = sets.map((x) => x || "–").join("/");
+					parts.push(`${tl(v.name, lang)} ${nums}${unitLabel(v.unit)}`);
 				}
 			}
 			if (parts.length) {
@@ -212,36 +230,38 @@ export default function Workout() {
 													))}
 												</div>
 											)}
-											<div className="flex items-center gap-3">
-												<div className="flex-1 min-w-0">
-													{item.length === 1 && (
-														<p className="font-medium text-gray-900 dark:text-gray-100">
-															{tl(v.name, lang)}
-														</p>
-													)}
-													<p className="text-sm text-gray-600 dark:text-gray-400">
-														<span className="font-semibold text-gray-800 dark:text-gray-200">
-															{v.target}
-														</span>
-														{v.unit !== "reps" && unitLabel(v.unit)}
-														{v.cue && ` · ${tl(v.cue, lang)}`}
+											<div>
+												{item.length === 1 && (
+													<p className="font-medium text-gray-900 dark:text-gray-100">
+														{tl(v.name, lang)}
 													</p>
-												</div>
+												)}
+												<p className="text-sm text-gray-600 dark:text-gray-400">
+													<span className="font-semibold text-gray-800 dark:text-gray-200">
+														{v.target}
+													</span>
+													{v.unit !== "reps" && unitLabel(v.unit)}
+													{v.cue && ` · ${tl(v.cue, lang)}`}
+												</p>
 												{tracked && (
-													<div className="flex items-center gap-1.5 shrink-0">
-														<input
-															type="number"
-															inputMode="numeric"
-															min="0"
-															value={draft.values[v.id] ?? ""}
-															placeholder={last?.values[v.id] ?? "–"}
-															onChange={(e) =>
-																setValue(block, v.id, e.target.value)
-															}
-															aria-label={`${tl(v.name, lang)}: ${t("workout.result")}`}
-															className="w-16 rounded-md border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 px-2 py-1.5 text-center text-gray-900 dark:text-gray-100 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
-														/>
-														<span className="w-7 text-xs text-gray-500 dark:text-gray-400">
+													<div className="flex items-center gap-2 mt-2">
+														{Array.from({ length: setsOf(v) }, (_, n) => (
+															<input
+																// biome-ignore lint/suspicious/noArrayIndexKey: fixed-length list of sets
+																key={`${v.id}-${n}`}
+																type="number"
+																inputMode="numeric"
+																min="0"
+																value={draft.values[v.id]?.[n] ?? ""}
+																placeholder={last?.values[v.id]?.[n] || "–"}
+																onChange={(e) =>
+																	setValue(block, v, n, e.target.value)
+																}
+																aria-label={`${tl(v.name, lang)}: ${t("workout.set", { n: n + 1 })}`}
+																className="w-14 rounded-md border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 px-1 py-1.5 text-center text-gray-900 dark:text-gray-100 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
+															/>
+														))}
+														<span className="text-xs text-gray-500 dark:text-gray-400">
 															{t(`workout.unit.${v.unit}`)}
 														</span>
 													</div>

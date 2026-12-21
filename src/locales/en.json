@@ -299,7 +299,7 @@
 		},
 		"progress": "Completed blocks",
 		"markDone": "Mark as done",
-		"result": "count",
+		"set": "set {{n}}",
 		"unit": { "reps": "reps", "sec": "sec", "min": "min" },
 		"finish": "Done – create summary",
 		"summary": "Summary",
