@@ -25,7 +25,8 @@
 		"wishlist": "Wishlist",
 		"foodAndDrink": "Food & drink",
 		"temperatures": "Internal temperatures",
-		"workout": "Workout"
+		"workout": "Workout",
+		"stretch": "Stretch"
 	},
 	"theme": {
 		"toggle": "Toggle between light and dark theme"
@@ -289,6 +290,23 @@
 			"ecological": "Organic",
 			"social": "Social wine"
 		}
+	},
+	"stretch": {
+		"title": "Stretch",
+		"tip": "Gentle pull, never pain. Breathe calmly.",
+		"minutes": "{{n}} min",
+		"start": "Start",
+		"pause": "Pause",
+		"resume": "Resume",
+		"skip": "Skip",
+		"stop": "Stop",
+		"left": "Left side",
+		"right": "Right side",
+		"step": "{{n}} / {{total}}",
+		"perSide": "{{s}} s per side",
+		"secs": "{{s}} s",
+		"done": "Done! Nice work.",
+		"again": "Go again"
 	},
 	"workout": {
 		"title": "Workout",

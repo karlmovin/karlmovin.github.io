@@ -17,6 +17,7 @@ import News from "./routes/news.tsx";
 import PassCalculator from "./routes/pass-calculator.tsx";
 import Recipes from "./routes/recipes.tsx";
 import Rpg from "./routes/rpg.tsx";
+import Stretch from "./routes/stretch.tsx";
 import Sts from "./routes/sts.tsx";
 import Temperatures from "./routes/temperatures.tsx";
 import Weather from "./routes/weather.tsx";
@@ -97,6 +98,10 @@ const router = createBrowserRouter([
 					{
 						path: "temperatures",
 						element: <Temperatures />,
+					},
+					{
+						path: "stretch",
+						element: <Stretch />,
 					},
 					{
 						path: "workout",

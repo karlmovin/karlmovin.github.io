@@ -390,6 +390,7 @@ export default function Nav() {
 				{ type: "link", to: "rpg", label: t("nav.rpg") },
 				{ type: "link", to: "wishlist", label: t("nav.wishlist") },
 				{ type: "link", to: "workout", label: t("nav.workout") },
+				{ type: "link", to: "stretch", label: t("nav.stretch") },
 				{
 					type: "external",
 					href: "https://boardgamegeek.com/collection/user/Suparn",

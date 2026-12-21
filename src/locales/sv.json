@@ -25,7 +25,8 @@
 		"wishlist": "Önskelista",
 		"foodAndDrink": "Mat och dryck",
 		"temperatures": "Innertemperaturer",
-		"workout": "Styrkepass"
+		"workout": "Styrkepass",
+		"stretch": "Stretch"
 	},
 	"theme": {
 		"toggle": "V\u00e4xla mellan ljust och m\u00f6rkt tema"
@@ -289,6 +290,23 @@
 			"ecological": "Ekologiskt",
 			"social": "Sällskapsvin"
 		}
+	},
+	"stretch": {
+		"title": "Stretch",
+		"tip": "Lätt sträck, aldrig smärta. Andas lugnt.",
+		"minutes": "{{n}} min",
+		"start": "Starta",
+		"pause": "Paus",
+		"resume": "Fortsätt",
+		"skip": "Hoppa över",
+		"stop": "Avsluta",
+		"left": "Vänster sida",
+		"right": "Höger sida",
+		"step": "{{n}} / {{total}}",
+		"perSide": "{{s}} s per sida",
+		"secs": "{{s}} s",
+		"done": "Klart! Bra jobbat.",
+		"again": "Kör igen"
 	},
 	"workout": {
 		"title": "Styrkepass",
