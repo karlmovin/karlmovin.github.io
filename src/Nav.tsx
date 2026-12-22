@@ -340,6 +340,8 @@ export default function Nav() {
 						{ type: "link", to: "workout", label: t("nav.workout") },
 						{ type: "link", to: "stretch", label: t("nav.stretch") },
 						{ type: "link", to: "knees", label: t("nav.knees") },
+						{ type: "link", to: "kettlebell", label: t("nav.kettlebell") },
+						{ type: "link", to: "sandbag", label: t("nav.sandbag") },
 					],
 				},
 				{

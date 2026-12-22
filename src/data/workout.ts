@@ -1,6 +1,6 @@
 import type { Translated } from "./i18n-helpers";
 
-export type Unit = "reps" | "sec" | "min";
+export type Unit = "reps" | "sec" | "min" | "m";
 
 export type Variant = {
 	id: string;
