@@ -20,6 +20,7 @@ import PassCalculator from "./routes/pass-calculator.tsx";
 import Recipes from "./routes/recipes.tsx";
 import Rpg from "./routes/rpg.tsx";
 import Sandbag from "./routes/sandbag.tsx";
+import Sleep from "./routes/sleep.tsx";
 import Stretch from "./routes/stretch.tsx";
 import Sts from "./routes/sts.tsx";
 import Temperatures from "./routes/temperatures.tsx";
@@ -113,6 +114,10 @@ const router = createBrowserRouter([
 					{
 						path: "sandbag",
 						element: <Sandbag />,
+					},
+					{
+						path: "sleep",
+						element: <Sleep />,
 					},
 					{
 						path: "stretch",

@@ -30,7 +30,8 @@
 		"health": "Health",
 		"knees": "Knees",
 		"kettlebell": "Kettlebell",
-		"sandbag": "Sandbag"
+		"sandbag": "Sandbag",
+		"sleep": "Sleep"
 	},
 	"theme": {
 		"toggle": "Toggle between light and dark theme"
@@ -347,6 +348,29 @@
 		"weightTitle": "How heavy?",
 		"weight": "Start lighter than you think. BOXROX suggests 25–50% of bodyweight to start, Garage Gym Reviews about half of bodyweight if you have trained before. REP Fitness suggests a bag you can bear-hug squat for 8–10 controlled reps. The sand shifts, so the bag feels heavier and less stable than the number suggests.",
 		"sourcesNote": "Sets and reps follow the sources where they give numbers (REP and BOXROX). The exercise order and carry distance are my simplifications for beginners."
+	},
+	"sleep": {
+		"title": "Fall asleep",
+		"intro": "Lie down, pick a method and follow along.",
+		"methods": {
+			"breathing": "4-7-8 breathing",
+			"relax": "Muscle relaxation",
+			"military": "Military method",
+			"calm": "Calm place"
+		},
+		"start": "Start",
+		"stop": "Stop",
+		"again": "Go again",
+		"done": "Done. Sleep well.",
+		"cycle": "{{n}} / {{total}}",
+		"tense": "Tense",
+		"release": "Release",
+		"minutes": "about {{n}} min",
+		"breathingCaution": "If you have asthma or COPD, talk to a doctor before trying the breathing method.",
+		"militaryNote": "The source notes there is little scientific support for the method working as fast as claimed.",
+		"prepTitle": "Before you try",
+		"moreTitle": "More methods",
+		"sourcesNote": "Everything comes from the Healthline article. Several of the methods have limited scientific support. If you have long-term sleep problems, talk to a doctor."
 	},
 	"workout": {
 		"title": "Workout",

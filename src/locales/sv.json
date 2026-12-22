@@ -30,7 +30,8 @@
 		"health": "Hälsa",
 		"knees": "Knän",
 		"kettlebell": "Kettlebell",
-		"sandbag": "Sandbag"
+		"sandbag": "Sandbag",
+		"sleep": "Somna"
 	},
 	"theme": {
 		"toggle": "V\u00e4xla mellan ljust och m\u00f6rkt tema"
@@ -347,6 +348,29 @@
 		"weightTitle": "Hur tung?",
 		"weight": "Börja lättare än du tror. BOXROX föreslår 25–50 % av kroppsvikten som start, Garage Gym Reviews ungefär hälften av kroppsvikten om du har tränat förut. REP Fitness tipsar om en säck du klarar 8–10 kontrollerade björnkram-knäböj med. Sanden skiftar, så säcken känns tyngre och mer ostadig än siffran visar.",
 		"sourcesNote": "Set och reps följer källorna där de anger siffror (REP och BOXROX). Övningsordningen och bärdistansen är mina förenklingar för nybörjare."
+	},
+	"sleep": {
+		"title": "Somna",
+		"intro": "Lägg dig ner, välj en metod och följ med.",
+		"methods": {
+			"breathing": "4-7-8-andning",
+			"relax": "Muskelavslappning",
+			"military": "Militärmetoden",
+			"calm": "Lugn plats"
+		},
+		"start": "Starta",
+		"stop": "Avsluta",
+		"again": "Kör igen",
+		"done": "Klart. Sov gott.",
+		"cycle": "{{n}} / {{total}}",
+		"tense": "Spänn",
+		"release": "Släpp",
+		"minutes": "ca {{n}} min",
+		"breathingCaution": "Har du astma eller KOL: prata med läkare innan du provar andningsmetoden.",
+		"militaryNote": "Källan påpekar att det saknas vetenskapligt stöd för att metoden fungerar så snabbt som sägs.",
+		"prepTitle": "Innan du försöker",
+		"moreTitle": "Fler metoder",
+		"sourcesNote": "Allt kommer från Healthline-artikeln. Flera av metoderna har begränsat vetenskapligt stöd. Har du långvariga sömnproblem: prata med läkare."
 	},
 	"workout": {
 		"title": "Styrkepass",
