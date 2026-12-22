@@ -28,7 +28,10 @@
 		"workout": "Styrkepass",
 		"stretch": "Stretch",
 		"health": "Hälsa",
-		"knees": "Knän"
+		"knees": "Knän",
+		"kettlebell": "Kettlebell",
+		"sandbag": "Sandbag",
+		"sleep": "Somna"
 	},
 	"theme": {
 		"toggle": "V\u00e4xla mellan ljust och m\u00f6rkt tema"
@@ -318,10 +321,56 @@
 			"tempo": "Full rörelse, sänk långsamt"
 		},
 		"summaryTitle": "Knäträning",
-		"sources": "Källor",
 		"sourcesNote": "Övningarna är förenklade (utan redskap) efter källorna. Där artikeln saknar siffror är reps mina förslag. Se länkarna för videor och progressioner.",
 		"whyTitle": "Varför fot och höft?",
 		"why": "Båda källorna menar att knäet oftast är offret, inte orsaken. Om vrister och höfter inte rör sig eller orkar tillräckligt får knäet ta smällen. Därför ingår några övningar för dem här, tillsammans med övningar där knäet själv belastas."
+	},
+	"kettlebell": {
+		"title": "Kettlebell",
+		"tips": {
+			"freq": "2–3 pass/vecka",
+			"reserve": "Sluta 1–3 reps före utmattning",
+			"form": "Teknik före tyngd"
+		},
+		"summaryTitle": "Kettlebell",
+		"weightTitle": "Hur tung?",
+		"weight": "Börja lätt. BarBend och TRX säger att tekniken ska sitta före vikten. TRX föreslår som start 12–15 lb (ca 6–7 kg) för kvinnor och 20–25 lb (ca 9–11 kg) för män. Välj en bjällra du bekvämt klarar att pressa och göra knäböj med. Börja med en bjällra, så lär du dig rörelserna och jämnar ut skillnader mellan sidorna.",
+		"sourcesNote": "Övningarna och ordningen följer källorna. De anger nästan inga set eller reps, så siffrorna här är mina förslag för nybörjare."
+	},
+	"sandbag": {
+		"title": "Sandbag",
+		"tips": {
+			"freq": "2–3 pass/vecka",
+			"reserve": "Sluta 1–3 reps före utmattning",
+			"form": "Håll säcken nära kroppen"
+		},
+		"summaryTitle": "Sandbag",
+		"weightTitle": "Hur tung?",
+		"weight": "Börja lättare än du tror. BOXROX föreslår 25–50 % av kroppsvikten som start, Garage Gym Reviews ungefär hälften av kroppsvikten om du har tränat förut. REP Fitness tipsar om en säck du klarar 8–10 kontrollerade björnkram-knäböj med. Sanden skiftar, så säcken känns tyngre och mer ostadig än siffran visar.",
+		"sourcesNote": "Set och reps följer källorna där de anger siffror (REP och BOXROX). Övningsordningen och bärdistansen är mina förenklingar för nybörjare."
+	},
+	"sleep": {
+		"title": "Somna",
+		"intro": "Lägg dig ner, välj en metod och följ med.",
+		"methods": {
+			"breathing": "4-7-8-andning",
+			"relax": "Muskelavslappning",
+			"military": "Militärmetoden",
+			"calm": "Lugn plats"
+		},
+		"start": "Starta",
+		"stop": "Avsluta",
+		"again": "Kör igen",
+		"done": "Klart. Sov gott.",
+		"cycle": "{{n}} / {{total}}",
+		"tense": "Spänn",
+		"release": "Släpp",
+		"minutes": "ca {{n}} min",
+		"breathingCaution": "Har du astma eller KOL: prata med läkare innan du provar andningsmetoden.",
+		"militaryNote": "Källan påpekar att det saknas vetenskapligt stöd för att metoden fungerar så snabbt som sägs.",
+		"prepTitle": "Innan du försöker",
+		"moreTitle": "Fler metoder",
+		"sourcesNote": "Allt kommer från Healthline-artikeln. Flera av metoderna har begränsat vetenskapligt stöd. Har du långvariga sömnproblem: prata med läkare."
 	},
 	"workout": {
 		"title": "Styrkepass",
@@ -332,9 +381,10 @@
 		},
 		"progress": "Genomförda moment",
 		"moreInfo": "Mer info",
+		"sources": "Källor",
 		"markDone": "Markera som klar",
 		"set": "set {{n}}",
-		"unit": { "reps": "reps", "sec": "sek", "min": "min" },
+		"unit": { "reps": "reps", "sec": "sek", "min": "min", "m": "m" },
 		"finish": "Klar – skapa sammanfattning",
 		"summary": "Sammanfattning",
 		"summaryTitle": "Styrkepass",

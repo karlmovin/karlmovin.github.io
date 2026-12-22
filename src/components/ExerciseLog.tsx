@@ -27,8 +27,13 @@ const itemKey = (item: Item) => item[0].id;
 /** Number of sets, read from a target like "3 × 5–8"; 1 if there is none. */
 const setsOf = (v: Variant) => Number(v.target.match(/^(\d+)\s*×/)?.[1] ?? 1);
 
-const unitLabel = (unit: Unit) =>
-	unit === "reps" ? "" : unit === "sec" ? " s" : " min";
+const unitLabels: Record<Unit, string> = {
+	reps: "",
+	sec: " s",
+	min: " min",
+	m: " m",
+};
+const unitLabel = (unit: Unit) => unitLabels[unit];
 
 function isoDate(d: Date): string {
 	const pad = (n: number) => String(n).padStart(2, "0");

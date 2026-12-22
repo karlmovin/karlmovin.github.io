@@ -28,7 +28,10 @@
 		"workout": "Workout",
 		"stretch": "Stretch",
 		"health": "Health",
-		"knees": "Knees"
+		"knees": "Knees",
+		"kettlebell": "Kettlebell",
+		"sandbag": "Sandbag",
+		"sleep": "Sleep"
 	},
 	"theme": {
 		"toggle": "Toggle between light and dark theme"
@@ -318,10 +321,56 @@
 			"tempo": "Full range, lower slowly"
 		},
 		"summaryTitle": "Knee training",
-		"sources": "Sources",
 		"sourcesNote": "Exercises are simplified (no equipment) from the sources. Where the article gives no numbers, reps are my suggestions. See the links for videos and progressions.",
 		"whyTitle": "Why foot and hip?",
 		"why": "Both sources argue the knee is usually the victim, not the cause. If ankles and hips lack mobility or strength, the knee takes the hit. That is why a few exercises for them are included, alongside exercises that load the knee itself."
+	},
+	"kettlebell": {
+		"title": "Kettlebell",
+		"tips": {
+			"freq": "2–3 sessions/week",
+			"reserve": "Stop 1–3 reps before failure",
+			"form": "Form before weight"
+		},
+		"summaryTitle": "Kettlebell",
+		"weightTitle": "How heavy?",
+		"weight": "Start light. BarBend and TRX say form comes before weight. TRX suggests starting at 12–15 lb (about 6–7 kg) for women and 20–25 lb (about 9–11 kg) for men. Pick a bell you can comfortably press and squat. Start with one bell to learn the moves and even out differences between sides.",
+		"sourcesNote": "Exercises and order follow the sources. They give almost no sets or reps, so the numbers here are my suggestions for beginners."
+	},
+	"sandbag": {
+		"title": "Sandbag",
+		"tips": {
+			"freq": "2–3 sessions/week",
+			"reserve": "Stop 1–3 reps before failure",
+			"form": "Keep the bag close to your body"
+		},
+		"summaryTitle": "Sandbag",
+		"weightTitle": "How heavy?",
+		"weight": "Start lighter than you think. BOXROX suggests 25–50% of bodyweight to start, Garage Gym Reviews about half of bodyweight if you have trained before. REP Fitness suggests a bag you can bear-hug squat for 8–10 controlled reps. The sand shifts, so the bag feels heavier and less stable than the number suggests.",
+		"sourcesNote": "Sets and reps follow the sources where they give numbers (REP and BOXROX). The exercise order and carry distance are my simplifications for beginners."
+	},
+	"sleep": {
+		"title": "Fall asleep",
+		"intro": "Lie down, pick a method and follow along.",
+		"methods": {
+			"breathing": "4-7-8 breathing",
+			"relax": "Muscle relaxation",
+			"military": "Military method",
+			"calm": "Calm place"
+		},
+		"start": "Start",
+		"stop": "Stop",
+		"again": "Go again",
+		"done": "Done. Sleep well.",
+		"cycle": "{{n}} / {{total}}",
+		"tense": "Tense",
+		"release": "Release",
+		"minutes": "about {{n}} min",
+		"breathingCaution": "If you have asthma or COPD, talk to a doctor before trying the breathing method.",
+		"militaryNote": "The source notes there is little scientific support for the method working as fast as claimed.",
+		"prepTitle": "Before you try",
+		"moreTitle": "More methods",
+		"sourcesNote": "Everything comes from the Healthline article. Several of the methods have limited scientific support. If you have long-term sleep problems, talk to a doctor."
 	},
 	"workout": {
 		"title": "Workout",
@@ -332,9 +381,10 @@
 		},
 		"progress": "Completed blocks",
 		"moreInfo": "More info",
+		"sources": "Sources",
 		"markDone": "Mark as done",
 		"set": "set {{n}}",
-		"unit": { "reps": "reps", "sec": "sec", "min": "min" },
+		"unit": { "reps": "reps", "sec": "sec", "min": "min", "m": "m" },
 		"finish": "Done – create summary",
 		"summary": "Summary",
 		"summaryTitle": "Workout",
