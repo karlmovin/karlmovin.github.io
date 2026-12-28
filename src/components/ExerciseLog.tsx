@@ -47,6 +47,8 @@ type Props = {
 	/** Translation namespace holding title, summaryTitle and tips.* */
 	ns: string;
 	tips: string[];
+	/** Days until the next session is suggested, from–to (default 2–3) */
+	restDays?: [number, number];
 	/** Optional content above the log, e.g. a collapsed explanation */
 	intro?: ReactNode;
 	/** Optional content below the log, e.g. sources */
@@ -59,6 +61,7 @@ export default function ExerciseLog({
 	storageKey,
 	ns,
 	tips,
+	restDays = [2, 3],
 	intro,
 	footer,
 }: Props) {
@@ -130,12 +133,12 @@ export default function ExerciseLog({
 		}
 		lines.push(
 			t("workout.nextSession", {
-				from: fmt.format(new Date(today.getTime() + 2 * dayMs)),
-				to: fmt.format(new Date(today.getTime() + 3 * dayMs)),
+				from: fmt.format(new Date(today.getTime() + restDays[0] * dayMs)),
+				to: fmt.format(new Date(today.getTime() + restDays[1] * dayMs)),
 			}),
 		);
 		return lines.join("\n");
-	}, [draft, lang, t, blocks, ns]);
+	}, [draft, lang, t, blocks, ns, restDays]);
 
 	const finish = () => {
 		const next: Last = { date: isoDate(new Date()), values: draft.values };
