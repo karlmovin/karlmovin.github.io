@@ -31,7 +31,8 @@
 		"knees": "Knän",
 		"kettlebell": "Kettlebell",
 		"sandbag": "Sandbag",
-		"sleep": "Somna"
+		"sleep": "Somna",
+		"plyometrics": "Hoppträning"
 	},
 	"theme": {
 		"toggle": "V\u00e4xla mellan ljust och m\u00f6rkt tema"
@@ -371,6 +372,18 @@
 		"prepTitle": "Innan du försöker",
 		"moreTitle": "Fler metoder",
 		"sourcesNote": "Allt kommer från Healthline-artikeln. Flera av metoderna har begränsat vetenskapligt stöd. Har du långvariga sömnproblem: prata med läkare."
+	},
+	"plyometrics": {
+		"title": "Hoppträning (plyometrics)",
+		"tips": {
+			"freq": "1–2 pass/vecka",
+			"surface": "Mjukt underlag, landa tyst",
+			"landing": "Landningen först"
+		},
+		"summaryTitle": "Hoppträning",
+		"safetyTitle": "Säkerhet & uppvärmning",
+		"safety": "Mjukt underlag: tjock matta, heltäckande golv eller gräs, aldrig kakel, betong eller asfalt. Hoppa bara några centimeter från golvet i början. Böj benen när du landar, landa mjukt och inte bara på hälarna eller trampdynorna. Hörs en duns tar du inte emot kraften rätt. Gör hoppen först i passet när du är pigg, och värm upp med 5 minuter lätt joggning och 5 minuter höga knän, hälspark, skipping eller sidosteg. Kör inte mer än 1–2 gånger i veckan. Har du haft besvär med knän, rygg eller höfter, eller dålig balans: fråga en läkare först.",
+		"sourcesNote": "Övningarna och ordningen följer källorna (HSS: landning, studsar, nedsteg, kroppsviktshopp; Harvard: skridskohopp, hopprep, hopp fram och tillbaka). Harvard anger 5–15 reps × 1–3 set för skridskohoppen, och HSS 20–30 cm för nedsteget. Övriga set och reps är mina förslag. Lådhopp och hinderhopp är utelämnade eftersom båda källorna kallar dem avancerade."
 	},
 	"workout": {
 		"title": "Styrkepass",

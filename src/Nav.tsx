@@ -343,6 +343,7 @@ export default function Nav() {
 						{ type: "link", to: "kettlebell", label: t("nav.kettlebell") },
 						{ type: "link", to: "sandbag", label: t("nav.sandbag") },
 						{ type: "link", to: "sleep", label: t("nav.sleep") },
+						{ type: "link", to: "plyometrics", label: t("nav.plyometrics") },
 					],
 				},
 				{

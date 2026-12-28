@@ -17,6 +17,7 @@ import Knees from "./routes/knees.tsx";
 import LinksPage from "./routes/links.tsx";
 import News from "./routes/news.tsx";
 import PassCalculator from "./routes/pass-calculator.tsx";
+import Plyometrics from "./routes/plyometrics.tsx";
 import Recipes from "./routes/recipes.tsx";
 import Rpg from "./routes/rpg.tsx";
 import Sandbag from "./routes/sandbag.tsx";
@@ -118,6 +119,10 @@ const router = createBrowserRouter([
 					{
 						path: "sleep",
 						element: <Sleep />,
+					},
+					{
+						path: "plyometrics",
+						element: <Plyometrics />,
 					},
 					{
 						path: "stretch",
