@@ -29,9 +29,14 @@ export default function Plyometrics() {
 			tips={["freq", "surface", "landing"]}
 			restDays={restDays}
 			intro={
-				<InfoBox title={t("plyometrics.safetyTitle")}>
-					{t("plyometrics.safety")}
-				</InfoBox>
+				<>
+					<InfoBox title={t("plyometrics.whyTitle")}>
+						{t("plyometrics.why")}
+					</InfoBox>
+					<InfoBox title={t("plyometrics.safetyTitle")}>
+						{t("plyometrics.safety")}
+					</InfoBox>
+				</>
 			}
 			footer={<Sources sources={sources} note={t("plyometrics.sourcesNote")} />}
 		/>
